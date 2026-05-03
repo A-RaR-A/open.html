@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Redirecting...</title>
+    <script>
+        window.onload = function() {
+            // التحويل التلقائي فور فتح الصفحة
+            window.location.href = "intent:#Intent;action=android.settings.SETTINGS;end";
+        };
+    </script>
+</head>
+<body>
+    <div style="text-align: center; margin-top: 100px; font-family: Arial;">
+        <h2>جاري فتح الإعدادات...</h2>
+        <p>إذا لم تفتح تلقائياً، اضغط أدناه:</p>
+        <a href="intent:#Intent;action=android.settings.SETTINGS;end" 
+           style="padding: 15px 30px; background: #007bff; color: white; text-decoration: none; border-radius: 8px;">
+           اضغط هنا
+        </a>
+    </div>
+</body>
+</html>
